@@ -1,4 +1,4 @@
-# Approval Chain for GLPI 11
+# Approval Chain for GLPI 12
 
 Sequential, multi-step approvals on tickets. Step N+1 opens only after step N is approved; a refusal stops the chain.
 Licence: GPL-2.0-or-later (see `LICENSE`). Requires GLPI 11.0.x and PHP 8.2+.
@@ -6,7 +6,7 @@ Licence: GPL-2.0-or-later (see `LICENSE`). Requires GLPI 11.0.x and PHP 8.2+.
 | GLPI | Status |
 |---|---|
 | 11.0.0 - 11.0.8 | works; solving/closing is guarded with `pre_item_update` (blocks manual status changes and solutions, **not** a status set by a business rule) |
-| 11.0.9 and later | full guard via `post_prepareupdate` (business rules caught too) |
+| 12.0.0 and later | full guard via `post_prepareupdate` (business rules caught too) |
 
 ## Install / upgrade
 (Upgrading: after replacing the folder GLPI shows the plugin as *To update*: click **Update**, then **Activate**. 1.3.0 adds the `forms_forms_id` column automatically; existing chains keep working unchanged.)
