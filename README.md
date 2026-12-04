@@ -1,7 +1,7 @@
 # Approval Chain for GLPI 12
 
 Sequential, multi-step approvals on tickets. Step N+1 opens only after step N is approved; a refusal stops the chain.
-Licence: GPL-2.0-or-later (see `LICENSE`). Requires GLPI 11.0.x and PHP 8.2+.
+Licence: GPL-2.0-or-later (see `LICENSE`). Requires GLPI 12.0.x and PHP 8.3+.
 
 | GLPI | Status |
 |---|---|
